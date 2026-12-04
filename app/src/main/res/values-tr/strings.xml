@@ -38,6 +38,12 @@
     <string name="file_vs_identical">Bu iki dosya aynı</string>
     <string name="file_vs_differ">Bu iki dosya farklı</string>
     <string name="file_vs_sub">%1$s ve %2$s · %3$s ile karşılaştırıldı</string>
+    <string name="apk_signer_same">Aynı sertifikayla imzalanmış</string>
+    <string name="apk_signer_rotated">Aynı imzalayan, anahtar yenilenmiş</string>
+    <string name="apk_signer_differ">Farklı sertifikalarla imzalanmış</string>
+    <string name="apk_signer_sub">%1$s ve %2$s · iki imza da doğrulandı</string>
+    <string name="apk_signer_invalid">%1$s dosyasında geçerli bir APK imzası yok</string>
+    <string name="apk_signer_unreadable">%1$s dosyasının imzası okunamadı</string>
 
     <!-- Text -->
     <string name="text_label">Hash\'i alınacak metin</string>

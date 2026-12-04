@@ -8,6 +8,8 @@ import androidx.lifecycle.viewModelScope
 import com.hashpony.android.R
 import com.hashpony.android.data.AlgorithmKit
 import com.hashpony.android.data.PreferencesRepository
+import com.hashpony.android.hash.ApkSignerState
+import com.hashpony.android.hash.ApkSigners
 import com.hashpony.android.hash.FileHashing
 import com.hashpony.android.hash.SafTree
 import com.hashpony.android.i18n.LanguageManager
@@ -37,6 +39,8 @@ data class FileUiState(
     val progress: Float?, // 0..1, or null for indeterminate
     val results: Map<String, ByteArray>,
     val error: String? = null,
+    /** Null unless the file is an APK. Kept across rehashes once read. */
+    val signer: ApkSignerState? = null,
 )
 
 class FilesViewModel(app: Application) : AndroidViewModel(app) {
@@ -141,6 +145,7 @@ class FilesViewModel(app: Application) : AndroidViewModel(app) {
                         isCancelled = { !isActive },
                     )
                     updateAt(index) { it.copy(status = HashStatus.DONE, progress = 1f, results = results) }
+                    readSigner(index, file)
                 } catch (c: HashCancelledException) {
                     updateAt(index) { it.copy(status = HashStatus.CANCELLED, progress = null) }
                     return@launch
@@ -151,6 +156,20 @@ class FilesViewModel(app: Application) : AndroidViewModel(app) {
                 }
             }
         }
+    }
+
+    /**
+     * For an APK, verify its signature and record who signed it, so two APKs
+     * can be compared by signer. Skipped when a finished answer is already held
+     * (a rehash after an algorithm change doesn't need it again).
+     */
+    private fun readSigner(index: Int, file: FileUiState) {
+        if (!ApkSigners.isApk(file.name)) return
+        val held = _files.value.getOrNull(index)?.signer
+        if (held is ApkSignerState.Verified || held is ApkSignerState.Invalid) return
+        updateAt(index) { it.copy(signer = ApkSignerState.Reading) }
+        val state = ApkSigners.read(getApplication<Application>(), file.uri)
+        updateAt(index) { it.copy(signer = state) }
     }
 
     private fun updateAt(index: Int, transform: (FileUiState) -> FileUiState) {

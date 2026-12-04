@@ -38,6 +38,12 @@
     <string name="file_vs_identical">두 파일이 동일합니다</string>
     <string name="file_vs_differ">두 파일이 다릅니다</string>
     <string name="file_vs_sub">%1$s 대 %2$s · 비교 기준: %3$s</string>
+    <string name="apk_signer_same">같은 인증서로 서명되었습니다</string>
+    <string name="apk_signer_rotated">같은 서명자이며 키가 교체되었습니다</string>
+    <string name="apk_signer_differ">서로 다른 인증서로 서명되었습니다</string>
+    <string name="apk_signer_sub">%1$s 대 %2$s · 두 서명 모두 확인됨</string>
+    <string name="apk_signer_invalid">%1$s에 유효한 APK 서명이 없습니다</string>
+    <string name="apk_signer_unreadable">%1$s의 서명을 읽을 수 없습니다</string>
 
     <!-- Text -->
     <string name="text_label">해시할 텍스트</string>

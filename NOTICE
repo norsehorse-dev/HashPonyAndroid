@@ -32,3 +32,10 @@ QR codes are rendered with the ZXing core library (encoder only):
     ZXing ("Zebra Crossing")
     https://github.com/zxing/zxing
     Licensed under the Apache License, Version 2.0.
+
+APK signatures are verified with apksig, the library behind apksigner:
+
+    apksig
+    https://android.googlesource.com/platform/tools/apksig
+    Copyright (c) The Android Open Source Project
+    Licensed under the Apache License, Version 2.0.

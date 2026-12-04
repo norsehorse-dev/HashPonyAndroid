@@ -38,6 +38,12 @@
     <string name="file_vs_identical">Ці два файли ідентичні</string>
     <string name="file_vs_differ">Ці два файли відрізняються</string>
     <string name="file_vs_sub">%1$s і %2$s · порівняно за %3$s</string>
+    <string name="apk_signer_same">Підписані одним сертифікатом</string>
+    <string name="apk_signer_rotated">Той самий підписант, ключ було змінено</string>
+    <string name="apk_signer_differ">Підписані різними сертифікатами</string>
+    <string name="apk_signer_sub">%1$s і %2$s · обидва підписи перевірено</string>
+    <string name="apk_signer_invalid">%1$s не має дійсного підпису APK</string>
+    <string name="apk_signer_unreadable">Не вдалося прочитати підпис %1$s</string>
 
     <!-- Text -->
     <string name="text_label">Текст для хешування</string>

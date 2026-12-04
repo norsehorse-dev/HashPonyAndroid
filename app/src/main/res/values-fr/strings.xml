@@ -39,6 +39,12 @@
     <string name="file_vs_identical">Ces deux fichiers sont identiques</string>
     <string name="file_vs_differ">Ces deux fichiers diffèrent</string>
     <string name="file_vs_sub">%1$s vs %2$s · comparés avec %3$s</string>
+    <string name="apk_signer_same">Signés avec le même certificat</string>
+    <string name="apk_signer_rotated">Même signataire, avec une clé renouvelée</string>
+    <string name="apk_signer_differ">Signés avec des certificats différents</string>
+    <string name="apk_signer_sub">%1$s vs %2$s · les deux signatures sont vérifiées</string>
+    <string name="apk_signer_invalid">%1$s n\'a pas de signature APK valide</string>
+    <string name="apk_signer_unreadable">Impossible de lire la signature de %1$s</string>
 
     <!-- Text -->
     <string name="text_label">Texte à hacher</string>

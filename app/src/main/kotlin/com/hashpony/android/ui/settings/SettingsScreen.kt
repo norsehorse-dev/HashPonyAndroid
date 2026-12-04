@@ -333,6 +333,7 @@ private val COMPONENTS = listOf(
     "xxHash (vendored port)" to "BSD 2-Clause, © Yann Collet",
     "IBM Plex Mono" to "SIL Open Font License 1.1, © IBM Corp.",
     "ZXing core (QR encoder)" to "Apache License 2.0",
+    "apksig (APK signature verifier)" to "Apache License 2.0, © The Android Open Source Project",
     "AndroidX & Jetpack Compose" to "Apache License 2.0",
     "Material Components / Material 3" to "Apache License 2.0",
     "Kotlin & Kotlin Coroutines" to "Apache License 2.0",

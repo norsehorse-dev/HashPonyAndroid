@@ -112,6 +112,9 @@ dependencies {
     // QR encoder only (pure Java, no camera, no network). Scanning is handed to
     // an installed scanner app, so HashPony stays zero-permission.
     implementation(libs.zxing.core)
+    // Verifies APK signatures (v1 to v3.1) and returns the signing certificates,
+    // for the same-signer check between two APKs. Pure Java, no network.
+    implementation(libs.apksig)
 
     debugImplementation(libs.androidx.ui.tooling)
 

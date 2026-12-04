@@ -38,6 +38,12 @@
     <string name="file_vs_identical">这两个文件完全相同</string>
     <string name="file_vs_differ">这两个文件不同</string>
     <string name="file_vs_sub">%1$s 与 %2$s · 以 %3$s 比较</string>
+    <string name="apk_signer_same">使用同一证书签名</string>
+    <string name="apk_signer_rotated">签名者相同,密钥已轮换</string>
+    <string name="apk_signer_differ">使用不同的证书签名</string>
+    <string name="apk_signer_sub">%1$s 与 %2$s · 两个签名均已验证</string>
+    <string name="apk_signer_invalid">%1$s 没有有效的 APK 签名</string>
+    <string name="apk_signer_unreadable">无法读取 %1$s 的签名</string>
 
     <!-- Text -->
     <string name="text_label">要计算哈希的文本</string>

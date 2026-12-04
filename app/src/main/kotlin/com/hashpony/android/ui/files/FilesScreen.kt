@@ -26,6 +26,7 @@ import androidx.compose.material.icons.filled.CheckCircle
 import androidx.compose.material.icons.filled.Clear
 import androidx.compose.material.icons.filled.ContentPaste
 import androidx.compose.material.icons.filled.QrCodeScanner
+import androidx.compose.material.icons.filled.RemoveCircle
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
@@ -44,6 +45,9 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.hashpony.android.R
+import com.hashpony.android.hash.ApkSignerState
+import com.hashpony.android.hash.ApkSigners
+import com.hashpony.android.hash.SignerMatch
 import com.hashpony.android.ui.DigestRow
 import com.hashpony.android.ui.KitPicker
 import com.hashpony.android.ui.formatSize
@@ -54,6 +58,7 @@ import com.hashpony.android.ui.theme.InstrumentProgress
 import com.hashpony.android.ui.theme.ListDivider
 import com.hashpony.android.ui.theme.MatchGreen
 import com.hashpony.android.ui.theme.MetaStyle
+import com.hashpony.android.ui.theme.MissAmber
 import com.hashpony.android.ui.theme.PrimaryAction
 import com.hashpony.android.ui.theme.QuietAction
 import com.hashpony.android.ui.theme.SecondaryAction
@@ -199,6 +204,11 @@ fun FilesScreen(
                 item(key = "vs") {
                     FileVsFileVerdict(doneFiles[0], doneFiles[1], Modifier.padding(bottom = 12.dp))
                 }
+                if (doneFiles.all { it.signer != null && it.signer != ApkSignerState.Reading }) {
+                    item(key = "vs-signer") {
+                        ApkSignerVerdict(doneFiles[0], doneFiles[1], Modifier.padding(bottom = 12.dp))
+                    }
+                }
             }
             items(files, key = { it.uri.toString() }) { file ->
                 Column {
@@ -232,6 +242,50 @@ private fun FileVsFileVerdict(a: FileUiState, b: FileUiState, modifier: Modifier
         icon = if (identical) Icons.Filled.CheckCircle else Icons.Filled.Cancel,
         modifier = modifier,
     )
+}
+
+/**
+ * Same-signer verdict for two APKs. Each signature is verified first, so a
+ * match means both files really were signed by that certificate.
+ */
+@Composable
+private fun ApkSignerVerdict(a: FileUiState, b: FileUiState, modifier: Modifier = Modifier) {
+    val unreadable = listOf(a, b).firstOrNull { it.signer == ApkSignerState.Unreadable }
+    val invalid = listOf(a, b).firstOrNull { it.signer == ApkSignerState.Invalid }
+    val sa = a.signer as? ApkSignerState.Verified
+    val sb = b.signer as? ApkSignerState.Verified
+    when {
+        unreadable != null -> VerdictPanel(
+            title = stringResource(R.string.apk_signer_unreadable, unreadable.name),
+            detail = null,
+            color = MissAmber,
+            icon = Icons.Filled.RemoveCircle,
+            modifier = modifier,
+        )
+        invalid != null -> VerdictPanel(
+            title = stringResource(R.string.apk_signer_invalid, invalid.name),
+            detail = null,
+            color = FailRed,
+            icon = Icons.Filled.Cancel,
+            modifier = modifier,
+        )
+        sa != null && sb != null -> {
+            val match = remember(sa, sb) { ApkSigners.match(sa, sb) }
+            VerdictPanel(
+                title = stringResource(
+                    when (match) {
+                        SignerMatch.SAME -> R.string.apk_signer_same
+                        SignerMatch.ROTATED -> R.string.apk_signer_rotated
+                        SignerMatch.DIFFERENT -> R.string.apk_signer_differ
+                    },
+                ),
+                detail = stringResource(R.string.apk_signer_sub, a.name, b.name),
+                color = if (match == SignerMatch.DIFFERENT) FailRed else MatchGreen,
+                icon = if (match == SignerMatch.DIFFERENT) Icons.Filled.Cancel else Icons.Filled.CheckCircle,
+                modifier = modifier,
+            )
+        }
+    }
 }
 
 /** One file: name, size and status, then its digests. */

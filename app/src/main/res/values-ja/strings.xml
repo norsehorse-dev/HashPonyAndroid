@@ -38,6 +38,12 @@
     <string name="file_vs_identical">この 2 つのファイルは同一です</string>
     <string name="file_vs_differ">この 2 つのファイルは異なります</string>
     <string name="file_vs_sub">%1$s と %2$s · %3$s で比較</string>
+    <string name="apk_signer_same">同じ証明書で署名されています</string>
+    <string name="apk_signer_rotated">同じ署名者です(鍵はローテーション済み)</string>
+    <string name="apk_signer_differ">異なる証明書で署名されています</string>
+    <string name="apk_signer_sub">%1$s と %2$s · 両方の署名を検証済み</string>
+    <string name="apk_signer_invalid">%1$s に有効な APK 署名がありません</string>
+    <string name="apk_signer_unreadable">%1$s の署名を読み取れませんでした</string>
 
     <!-- Text -->
     <string name="text_label">ハッシュ化するテキスト</string>

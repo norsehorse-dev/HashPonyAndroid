@@ -26,6 +26,8 @@ Requires Android 8.0 or newer.
 - Algorithm kits: Downloads (SHA-256, SHA-512, SHA-1, MD5), Forensics
   (MD5, SHA-1, SHA-256), Everything, or your own Custom set
 - File against file: pick two files and see whether they're identical
+- APK against APK: pick two APKs and see whether the same certificate
+  signed both. Each signature is verified first
 - Show any digest as a QR code. Scanning one in hands off to a scanner app
   you already have, so HashPony never touches the camera
 - A plain-text verify receipt listing every file, its result and digests,
