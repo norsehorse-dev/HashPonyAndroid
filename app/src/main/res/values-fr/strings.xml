@@ -100,7 +100,7 @@
     <string name="theme_dark">Sombre</string>
     <string name="settings_help">Aide</string>
     <string name="help_files_title">Fichiers</string>
-    <string name="help_files_body">Choisissez des fichiers ou un dossier entier, ou partagez-les depuis une autre appli. Chaque fichier affiche ses empreintes au fil du calcul ; touchez une empreinte pour la copier. Collez une valeur attendue dans le champ de comparaison pour vérifier un téléchargement.</string>
+    <string name="help_files_body">Choisissez des fichiers ou un dossier entier, ou partagez-les depuis une autre appli. Chaque fichier affiche ses empreintes au fil du calcul ; touchez une empreinte pour la copier. Collez une valeur attendue dans le champ de comparaison pour vérifier un téléchargement. Choisissez deux APK pour voir si les deux sont signés avec le même certificat.</string>
     <string name="help_verify_title">Vérifier</string>
     <string name="help_verify_body">Indiquez à HashPony le dossier dans lequel vous avez téléchargé les fichiers. Il trouve le fichier de sommes et vérifie chaque entrée, en marquant chaque fichier OK, Échec ou Manquant.</string>
     <string name="help_text_title">Texte</string>

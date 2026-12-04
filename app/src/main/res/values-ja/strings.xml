@@ -99,7 +99,7 @@
     <string name="theme_dark">ダーク</string>
     <string name="settings_help">ヘルプ</string>
     <string name="help_files_title">ファイル</string>
-    <string name="help_files_body">ファイルやフォルダ全体を選択するか、他のアプリから共有して取り込みます。各ファイルのハッシュ値は読み込みながら順に表示され、タップするとコピーできます。ダウンロードを確認するには、期待値を比較欄に貼り付けてください。</string>
+    <string name="help_files_body">ファイルやフォルダ全体を選択するか、他のアプリから共有して取り込みます。各ファイルのハッシュ値は読み込みながら順に表示され、タップするとコピーできます。ダウンロードを確認するには、期待値を比較欄に貼り付けてください。APK を 2 つ選ぶと、同じ証明書で署名されているかどうかを確認できます。</string>
     <string name="help_verify_title">検証</string>
     <string name="help_verify_body">ダウンロード先のフォルダを HashPony で指定してください。チェックサムファイルを見つけてすべての項目を確認し、各ファイルを OK、失敗、欠落のいずれかで示します。</string>
     <string name="help_text_title">テキスト</string>

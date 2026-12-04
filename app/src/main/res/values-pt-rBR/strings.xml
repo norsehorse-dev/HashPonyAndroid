@@ -99,7 +99,7 @@
     <string name="theme_dark">Escuro</string>
     <string name="settings_help">Ajuda</string>
     <string name="help_files_title">Arquivos</string>
-    <string name="help_files_body">Escolha arquivos ou uma pasta inteira, ou compartilhe-os de outro app. Cada arquivo mostra seus hashes conforme são calculados; toque em um hash para copiar. Cole um valor esperado no campo de comparação para conferir um download.</string>
+    <string name="help_files_body">Escolha arquivos ou uma pasta inteira, ou compartilhe-os de outro app. Cada arquivo mostra seus hashes conforme são calculados; toque em um hash para copiar. Cole um valor esperado no campo de comparação para conferir um download. Escolha dois APKs para ver se ambos foram assinados com o mesmo certificado.</string>
     <string name="help_verify_title">Verificar</string>
     <string name="help_verify_body">Aponte o HashPony para a pasta onde você fez o download. Ele encontra o arquivo de somas e verifica cada entrada, marcando cada arquivo como OK, Falhou ou Ausente.</string>
     <string name="help_text_title">Texto</string>

@@ -52,6 +52,7 @@ Non-goals, deliberate:
 - No encryption. Other Pony apps own that, and Settings cross-links to them.
 - No duplicate-file finder at 1.0. It falls out of the engine almost for free, so it stays on the Phase E list rather than in scope.
 - No APK signing-certificate verification. AppVerifier already owns that niche and does it well; competing there adds nothing.
+  - Revised for 1.1.0: one narrow case was added on request, a same-signer verdict between two picked APKs in the Files tab. Checking an APK against a published certificate fingerprint stays out of scope.
 
 ## 4. Product shape
 

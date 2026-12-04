@@ -99,7 +99,7 @@
     <string name="theme_dark">Koyu</string>
     <string name="settings_help">Yardım</string>
     <string name="help_files_title">Dosyalar</string>
-    <string name="help_files_body">Dosyaları veya bütün bir klasörü seçin ya da başka bir uygulamadan paylaşın. Her dosyanın hash\'leri dosya okundukça görünür; kopyalamak için bir hash\'e dokunun. Bir indirmeyi denetlemek için beklenen değeri karşılaştırma kutusuna yapıştırın.</string>
+    <string name="help_files_body">Dosyaları veya bütün bir klasörü seçin ya da başka bir uygulamadan paylaşın. Her dosyanın hash\'leri dosya okundukça görünür; kopyalamak için bir hash\'e dokunun. Bir indirmeyi denetlemek için beklenen değeri karşılaştırma kutusuna yapıştırın. İkisinin de aynı sertifikayla imzalanıp imzalanmadığını görmek için iki APK seçin.</string>
     <string name="help_verify_title">Doğrulama</string>
     <string name="help_verify_body">HashPony\'ye dosyaları indirdiğiniz klasörü gösterin. Sağlama toplamı dosyasını bulur ve her girdiyi denetler; her dosyayı Tamam, Başarısız veya Eksik olarak işaretler.</string>
     <string name="help_text_title">Metin</string>

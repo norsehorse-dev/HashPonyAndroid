@@ -99,7 +99,7 @@
     <string name="theme_dark">深色</string>
     <string name="settings_help">帮助</string>
     <string name="help_files_title">文件</string>
-    <string name="help_files_body">选择文件或整个文件夹，或从其他应用分享进来。每个文件在计算时会显示各算法的哈希值；点按哈希值即可复制。将预期值粘贴到比较框中即可校验下载。</string>
+    <string name="help_files_body">选择文件或整个文件夹，或从其他应用分享进来。每个文件在计算时会显示各算法的哈希值；点按哈希值即可复制。将预期值粘贴到比较框中即可校验下载。选择两个 APK，即可查看它们是否由同一证书签名。</string>
     <string name="help_verify_title">校验</string>
     <string name="help_verify_body">将 HashPony 指向你下载文件所在的文件夹。它会找到校验和文件并检查每一项，将每个文件标记为正常、失败或缺失。</string>
     <string name="help_text_title">文本</string>

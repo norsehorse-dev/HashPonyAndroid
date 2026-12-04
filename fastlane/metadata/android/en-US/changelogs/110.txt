@@ -1,0 +1,1 @@
+Pick two APKs in the Files tab to see whether the same certificate signed both. Each signature is verified before the certificates are compared, a rotated signing key is recognised, and an unsigned or altered APK is named.

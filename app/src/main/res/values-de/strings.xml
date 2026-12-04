@@ -100,7 +100,7 @@
     <string name="theme_dark">Dunkel</string>
     <string name="settings_help">Hilfe</string>
     <string name="help_files_title">Dateien</string>
-    <string name="help_files_body">Wähle Dateien oder einen ganzen Ordner, oder teile sie aus einer anderen App. Jede Datei zeigt ihre Prüfsummen, während sie berechnet werden; tippe auf eine Prüfsumme zum Kopieren. Füge einen erwarteten Wert in das Vergleichsfeld ein, um einen Download zu prüfen.</string>
+    <string name="help_files_body">Wähle Dateien oder einen ganzen Ordner, oder teile sie aus einer anderen App. Jede Datei zeigt ihre Prüfsummen, während sie berechnet werden; tippe auf eine Prüfsumme zum Kopieren. Füge einen erwarteten Wert in das Vergleichsfeld ein, um einen Download zu prüfen. Wähle zwei APKs, um zu sehen, ob beide mit demselben Zertifikat signiert sind.</string>
     <string name="help_verify_title">Prüfen</string>
     <string name="help_verify_body">Wähle in HashPony den Ordner aus, in den du die Dateien heruntergeladen hast. HashPony findet die Prüfsummendatei, prüft jeden Eintrag und markiert jede Datei mit OK, Fehlgeschlagen oder Fehlt.</string>
     <string name="help_text_title">Text</string>

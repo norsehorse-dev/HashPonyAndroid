@@ -19,8 +19,8 @@ android {
         applicationId = "com.hashpony.android"
         minSdk = 26
         targetSdk = 36
-        versionCode = 100
-        versionName = "1.0.0"
+        versionCode = 110
+        versionName = "1.1.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         // minSdk 26 renders vector drawables natively; no support-library shim.

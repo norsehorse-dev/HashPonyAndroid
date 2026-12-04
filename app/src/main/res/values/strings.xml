@@ -100,7 +100,7 @@
     <string name="theme_dark">Dark</string>
     <string name="settings_help">Help</string>
     <string name="help_files_title">Files</string>
-    <string name="help_files_body">Pick files or a whole folder, or share them in from another app. Each file shows its digests as they stream; tap a digest to copy. Paste an expected value into the compare box to check a download.</string>
+    <string name="help_files_body">Pick files or a whole folder, or share them in from another app. Each file shows its digests as they stream; tap a digest to copy. Paste an expected value into the compare box to check a download. Pick two APKs to see whether the same certificate signed both.</string>
     <string name="help_verify_title">Verify</string>
     <string name="help_verify_body">Point HashPony at the folder you downloaded into. It finds the sums file and checks every entry, marking each file OK, Failed or Missing.</string>
     <string name="help_text_title">Text</string>
